@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools'))
 from build_handbook import CODE_PATHS
 
-SOURCE = ROOT / 'RBC_XCPC_算法模板/代码' / CODE_PATHS['bigint']
+SOURCE = ROOT / 'xingchen_xcpc_算法模板/代码' / CODE_PATHS['bigint']
 HARNESS = r"""
 int main()
 {
